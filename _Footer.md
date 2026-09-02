@@ -1,6 +1,6 @@
 Found something you want to change here? Don't edit these docs manually.
 Instead, suggest a change by
-[creating an issue](../issues),
+[creating an issue](issues),
 or
 [opening a pull request](https://github.com/UTDNebula/engineeringSandbox/pulls)
 with your change. See [How To Contribute](./How-to-Contribute) for more
