@@ -6,15 +6,15 @@ Welcome to the documentation! Whether you are a newcomer or an experienced devel
 
 ## Getting Started Guides
 
-*   **[How to Contribute](./How-to-Contribute)**: An end-to-end guide to the contribution workflow, finding and opening issues, and creating Pull Requests.
-*   **[Editor Setup](./Editor-Setup)**: Recommendations and configuration guides for Visual Studio Code and JetBrains WebStorm (TypeScript, React, Next.js, and Tailwind CSS).
-*   **[Git Setup & Workflow](./Git-Setup-and-Workflow)**: Setting up Git across Windows, macOS, and Linux, understanding CLI vs. GUI tools, branching, and resolving merge conflicts.
+- **[How to Contribute](./How-to-Contribute)**: An end-to-end guide to the contribution workflow, finding and opening issues, and creating Pull Requests.
+- **[Editor Setup](./Editor-Setup)**: Recommendations and configuration guides for Visual Studio Code and JetBrains WebStorm (TypeScript, React, Next.js, and Tailwind CSS).
+- **[Git Setup & Workflow](./Git-Setup-and-Workflow)**: Setting up Git across Windows, macOS, and Linux, understanding CLI vs. GUI tools, branching, and resolving merge conflicts.
 
-***
+---
 
 ## Community & Support
 
 Need help or want to chat with the team?
 
-*   Join the **[Nebula Discord Server](https://discord.utdnebula.com/)**
-*   Report bugs or request features on the **[GitHub Issues](https://github.com/UTDNebula/engineeringSandbox/issues)** page
+- Join the **[Nebula Discord Server](https://discord.utdnebula.com/)**
+- Report bugs or request features on the **[GitHub Issues](https://github.com/UTDNebula/engineeringSandbox/issues)** page
